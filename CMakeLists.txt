@@ -14,7 +14,7 @@ if(WIN32)
     list(APPEND CMAKE_PREFIX_PATH "C:/Qt/6.9.3/mingw_64")
 endif()
 
-find_package(Qt6 6.9.3 REQUIRED COMPONENTS Widgets)
+find_package(Qt6 REQUIRED COMPONENTS Widgets)
 
 add_executable(forge
     src/gui/main_gui.cpp
