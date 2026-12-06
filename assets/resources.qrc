@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/">
+        <file>forge_icon.png</file>
+    </qresource>
+</RCC>
+

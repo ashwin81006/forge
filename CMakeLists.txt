@@ -24,7 +24,12 @@ add_executable(forge
     src/engine/CompressionEngine.cpp
     src/archive/ArchiveWriter.cpp
     src/archive/ArchiveReader.cpp
+    assets/resources.qrc
 )
+
+if(WIN32)
+    target_sources(forge PRIVATE assets/forge.rc)
+endif()
 
 target_include_directories(forge PRIVATE
     .
